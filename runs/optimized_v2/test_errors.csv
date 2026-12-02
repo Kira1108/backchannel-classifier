@@ -1,0 +1,12 @@
+﻿id,text,target,prediction,score,correct,split,split_group,category,stt_stage
+BC00034,你继续说吧,1,0,0.3127802262746812,False,test,G00033,持续关注,final
+BC00035,嗯你说吧,1,0,0.6159223213045197,False,test,G00033,持续关注,final
+BC00094,我听到了,1,0,0.2889704975111353,False,test,G00091,确认收到,final
+BC00111,我懂了,1,0,0.4791296309649593,False,test,G00108,理解确认,final
+BC00130,明白这个意思了,1,0,0.21691786964309093,False,test,G00129,理解确认,final
+BC00146,原来还有这个说法,1,0,0.053779524913684415,False,test,G00145,中性情绪回应,final
+BC00150,怪不得呢,1,0,0.567377451937396,False,test,G00148,中性情绪回应,final
+BC00277,不是让你继续,0,1,0.893274015914568,False,test,G00274,纠正否定,final
+BC00460,不不不，你继续讲就行,1,0,0.10138536559940327,False,test,G00459,否定词但允许继续,final
+BC00482,对对但是,0,1,0.6870409439769144,False,test,G00036,流式前缀_继续或实质表达,partial
+BC00490,懂了你,0,1,0.6478000951417466,False,test,G00102,流式前缀_继续或实质表达,partial

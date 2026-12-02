@@ -1,0 +1,293 @@
+{
+  "model": "char TF-IDF (1–4) + LogisticRegression C=1, balanced",
+  "config": {
+    "data": "/Users/wanghuan/Desktop/back-channel/data.xlsx",
+    "output": "/Users/wanghuan/Desktop/back-channel/runs/baseline_v1",
+    "sheet": "样本",
+    "seed": 42,
+    "max_validation_false_pass_rate": 0.05
+  },
+  "data_sha256": "cfa5446bda83f9a69c440681d1ed48c0c71c06812361dcc7de7a0c537c4fe51a",
+  "data_quality": {
+    "excluded": 0,
+    "human_labeled": 0,
+    "unreviewed": 501,
+    "normalized_duplicates": 0
+  },
+  "total_samples": 501,
+  "independent_groups": 130,
+  "threshold": 0.6025339167611642,
+  "threshold_selection": "validation only: maximize recall subject to empirical false_pass_rate <= cap; tie-break precision then higher threshold",
+  "fit_seconds": 0.013344041013624519,
+  "model_bytes": 19548,
+  "latency_batch1_ms": {
+    "median": 0.431604,
+    "p95": 0.5350253499999998,
+    "repetitions": 500,
+    "warm": true
+  },
+  "environment": {
+    "python": "3.13.11",
+    "sklearn": "1.9.1",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64"
+  },
+  "metrics": {
+    "train": {
+      "group_count": 77,
+      "selected_threshold": {
+        "samples": 298,
+        "negatives": 163,
+        "positives": 135,
+        "accuracy": 0.9530201342281879,
+        "balanced_accuracy": 0.9481481481481482,
+        "backchannel_precision": 1.0,
+        "backchannel_recall": 0.8962962962962963,
+        "backchannel_f1": 0.9453125,
+        "false_pass_rate": 0.0,
+        "false_interrupt_rate": 0.1037037037037037,
+        "roc_auc": 0.9998636673483299,
+        "average_precision": 0.999836992981086,
+        "confusion_matrix": {
+          "tn": 163,
+          "fp": 0,
+          "fn": 14,
+          "tp": 121
+        }
+      },
+      "default_0_5": {
+        "samples": 298,
+        "negatives": 163,
+        "positives": 135,
+        "accuracy": 0.9932885906040269,
+        "balanced_accuracy": 0.9932288116337196,
+        "backchannel_precision": 0.9925925925925926,
+        "backchannel_recall": 0.9925925925925926,
+        "backchannel_f1": 0.9925925925925926,
+        "false_pass_rate": 0.006134969325153374,
+        "false_interrupt_rate": 0.007407407407407408,
+        "roc_auc": 0.9998636673483299,
+        "average_precision": 0.999836992981086,
+        "confusion_matrix": {
+          "tn": 162,
+          "fp": 1,
+          "fn": 1,
+          "tp": 134
+        }
+      },
+      "always_interrupt": {
+        "samples": 298,
+        "negatives": 163,
+        "positives": 135,
+        "accuracy": 0.5469798657718121,
+        "balanced_accuracy": 0.5,
+        "backchannel_precision": 0.0,
+        "backchannel_recall": 0.0,
+        "backchannel_f1": 0.0,
+        "false_pass_rate": 0.0,
+        "false_interrupt_rate": 1.0,
+        "roc_auc": 0.5,
+        "average_precision": 0.45302013422818793,
+        "confusion_matrix": {
+          "tn": 163,
+          "fp": 0,
+          "fn": 135,
+          "tp": 0
+        }
+      },
+      "train_majority_baseline": {
+        "samples": 298,
+        "negatives": 163,
+        "positives": 135,
+        "accuracy": 0.5469798657718121,
+        "balanced_accuracy": 0.5,
+        "backchannel_precision": 0.0,
+        "backchannel_recall": 0.0,
+        "backchannel_f1": 0.0,
+        "false_pass_rate": 0.0,
+        "false_interrupt_rate": 1.0,
+        "roc_auc": 0.5,
+        "average_precision": 0.45302013422818793,
+        "confusion_matrix": {
+          "tn": 163,
+          "fp": 0,
+          "fn": 135,
+          "tp": 0
+        }
+      }
+    },
+    "validation": {
+      "group_count": 27,
+      "selected_threshold": {
+        "samples": 105,
+        "negatives": 58,
+        "positives": 47,
+        "accuracy": 0.8095238095238095,
+        "balanced_accuracy": 0.7912692589875275,
+        "backchannel_precision": 0.9354838709677419,
+        "backchannel_recall": 0.6170212765957447,
+        "backchannel_f1": 0.7435897435897436,
+        "false_pass_rate": 0.034482758620689655,
+        "false_interrupt_rate": 0.3829787234042553,
+        "roc_auc": 0.9556126192223038,
+        "average_precision": 0.9435712561313141,
+        "confusion_matrix": {
+          "tn": 56,
+          "fp": 2,
+          "fn": 18,
+          "tp": 29
+        }
+      },
+      "default_0_5": {
+        "samples": 105,
+        "negatives": 58,
+        "positives": 47,
+        "accuracy": 0.8857142857142857,
+        "balanced_accuracy": 0.882428466617755,
+        "backchannel_precision": 0.8888888888888888,
+        "backchannel_recall": 0.851063829787234,
+        "backchannel_f1": 0.8695652173913043,
+        "false_pass_rate": 0.08620689655172414,
+        "false_interrupt_rate": 0.14893617021276595,
+        "roc_auc": 0.9556126192223038,
+        "average_precision": 0.9435712561313141,
+        "confusion_matrix": {
+          "tn": 53,
+          "fp": 5,
+          "fn": 7,
+          "tp": 40
+        }
+      },
+      "always_interrupt": {
+        "samples": 105,
+        "negatives": 58,
+        "positives": 47,
+        "accuracy": 0.5523809523809524,
+        "balanced_accuracy": 0.5,
+        "backchannel_precision": 0.0,
+        "backchannel_recall": 0.0,
+        "backchannel_f1": 0.0,
+        "false_pass_rate": 0.0,
+        "false_interrupt_rate": 1.0,
+        "roc_auc": 0.5,
+        "average_precision": 0.44761904761904764,
+        "confusion_matrix": {
+          "tn": 58,
+          "fp": 0,
+          "fn": 47,
+          "tp": 0
+        }
+      },
+      "train_majority_baseline": {
+        "samples": 105,
+        "negatives": 58,
+        "positives": 47,
+        "accuracy": 0.5523809523809524,
+        "balanced_accuracy": 0.5,
+        "backchannel_precision": 0.0,
+        "backchannel_recall": 0.0,
+        "backchannel_f1": 0.0,
+        "false_pass_rate": 0.0,
+        "false_interrupt_rate": 1.0,
+        "roc_auc": 0.5,
+        "average_precision": 0.44761904761904764,
+        "confusion_matrix": {
+          "tn": 58,
+          "fp": 0,
+          "fn": 47,
+          "tp": 0
+        }
+      }
+    },
+    "test": {
+      "group_count": 26,
+      "selected_threshold": {
+        "samples": 98,
+        "negatives": 55,
+        "positives": 43,
+        "accuracy": 0.826530612244898,
+        "balanced_accuracy": 0.807399577167019,
+        "backchannel_precision": 0.9333333333333333,
+        "backchannel_recall": 0.6511627906976745,
+        "backchannel_f1": 0.7671232876712328,
+        "false_pass_rate": 0.03636363636363636,
+        "false_interrupt_rate": 0.3488372093023256,
+        "roc_auc": 0.9640591966173362,
+        "average_precision": 0.9557868408675438,
+        "confusion_matrix": {
+          "tn": 53,
+          "fp": 2,
+          "fn": 15,
+          "tp": 28
+        }
+      },
+      "default_0_5": {
+        "samples": 98,
+        "negatives": 55,
+        "positives": 43,
+        "accuracy": 0.8979591836734694,
+        "balanced_accuracy": 0.8913319238900634,
+        "backchannel_precision": 0.9230769230769231,
+        "backchannel_recall": 0.8372093023255814,
+        "backchannel_f1": 0.8780487804878049,
+        "false_pass_rate": 0.05454545454545454,
+        "false_interrupt_rate": 0.16279069767441862,
+        "roc_auc": 0.9640591966173362,
+        "average_precision": 0.9557868408675438,
+        "confusion_matrix": {
+          "tn": 52,
+          "fp": 3,
+          "fn": 7,
+          "tp": 36
+        }
+      },
+      "always_interrupt": {
+        "samples": 98,
+        "negatives": 55,
+        "positives": 43,
+        "accuracy": 0.5612244897959183,
+        "balanced_accuracy": 0.5,
+        "backchannel_precision": 0.0,
+        "backchannel_recall": 0.0,
+        "backchannel_f1": 0.0,
+        "false_pass_rate": 0.0,
+        "false_interrupt_rate": 1.0,
+        "roc_auc": 0.5,
+        "average_precision": 0.4387755102040816,
+        "confusion_matrix": {
+          "tn": 55,
+          "fp": 0,
+          "fn": 43,
+          "tp": 0
+        }
+      },
+      "train_majority_baseline": {
+        "samples": 98,
+        "negatives": 55,
+        "positives": 43,
+        "accuracy": 0.5612244897959183,
+        "balanced_accuracy": 0.5,
+        "backchannel_precision": 0.0,
+        "backchannel_recall": 0.0,
+        "backchannel_f1": 0.0,
+        "false_pass_rate": 0.0,
+        "false_interrupt_rate": 1.0,
+        "roc_auc": 0.5,
+        "average_precision": 0.4387755102040816,
+        "confusion_matrix": {
+          "tn": 55,
+          "fp": 0,
+          "fn": 43,
+          "tp": 0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "合成数据、未复核标签；不代表线上真实 STT 效果",
+    "分组减少改写/前缀泄露，但常用词与类别仍可共享；缺少独立真实来源测试集",
+    "5% 仅是验证集经验约束，不是线上误放行率保证",
+    "scores 为未做独立概率校准的分类分数",
+    "仅适用于 bot 播放期间；空输入和完全未见字符默认打断"
+  ]
+}
